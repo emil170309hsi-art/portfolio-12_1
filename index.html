@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="A personal portfolio for IT projects, English learning, and Qur'an memorization.">
+  <title>Your Name — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header no-transition" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="EF home">EF<span>.</span></a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#work">Selected work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A LITTLE ABOUT WHAT I DO</p>
+        <h1 id="hero-title">Curious mind.<br><span class="highlight">Thoughtful work.</span></h1>
+        <p class="hero-description">Hello, I’m <strong>Emil Fikar</strong> — an aspiring <span class="editable">Student</span> exploring technology, language, and learning.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">A bit about me <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Open to learning &amp; collaboration</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Black and white profile portrait">
+        <div class="portrait-frame">
+          <img class="portrait" src="profile.png" alt="Portrait of Your Name">
+        </div>
+        <div class="hero-sticker" aria-hidden="true"><span>LEARNING<br>BY DOING</span><span class="sticker-star">✳</span></div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / A LITTLE INTRO</p>
+          <h2>More about<br><span class="muted-heading">the person</span><br>behind the work.</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p class="lead">I’m <span class="editable">Emil Fikar</span>, based i <span class="editable">Sukabumi</span>. I enjoy learning by making, practicing, and showing up consistently.</p>
+          <p>This space brings together a few areas I’m working on: IT projects, English language practice, and Qur’an memorization. The details are yours to personalize — add your story, what motivates you, and what you’re currently learning.</p>
+          <a class="underlined-link" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-bottom reveal">
+          <div class="about-fact"><span class="fact-mark">✳</span><span>Based in <strong>Indonesia, Lampung</strong></span></div>
+          <div class="about-fact"><span class="fact-mark">✳</span><span>Currently <strong>Progamming & Arabic </strong></span></div>
+          <div class="about-fact"><span class="fact-mark">✳</span><span>Say hello <strong>Emil170309@gmail.com</strong></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-pad" id="skills">
+      <div class="container">
+        <div class="skills-top reveal">
+          <div class="section-heading">
+            <p class="eyebrow">02 / THINGS I’M EXPLORING</p>
+            <h2>Skills &amp; <span class="highlight">interests.</span></h2>
+          </div>
+          <p class="skills-intro">A snapshot of what I’m practicing and building confidence in. Edit these to reflect your own skills.</p>
+        </div>
+        <div class="skill-list reveal">
+          <div class="skill-item"><span class="skill-number">01</span><span class="skill-name">IT &amp; Technology</span><span class="skill-detail">Frontend web development, HTML, CSS &amp; Python</span><span class="skill-arrow">↗</span></div>
+          <div class="skill-item"><span class="skill-number">02</span><span class="skill-name">English Language</span><span class="skill-detail">Reading comprehension, vocabulary &amp; writing</span><span class="skill-arrow">↗</span></div>
+          <div class="skill-item"><span class="skill-number">03</span><span class="skill-name">Tahfidz Al-Qur’an</span><span class="skill-detail">Daily memorization, murojaah &amp; tajweed focus</span><span class="skill-arrow">↗</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="container gallery-layout">
+        <div class="gallery-copy reveal">
+          <p class="eyebrow">03 / MOMENTS ALONG THE WAY</p>
+          <h2 id="gallery-title">Little things,<br><span class="muted-heading">kept close.</span></h2>
+          <p class="gallery-intro">A few snapshots from the everyday. Tap the photo to turn the page, or browse with the controls.</p>
+          <div class="gallery-count" aria-live="polite"><span id="gallery-current">01</span><span class="count-rule"></span><span id="gallery-total">04</span></div>
+        </div>
+        <div class="gallery-view reveal">
+          <div class="photo-stack" aria-label="Interactive photo stack">
+            <button class="photo-card photo-card-profile" type="button" aria-label="View photo: A walk among the trees">
+              <img src="profile.png" alt="A quiet walk among leafy trees">
+              <span class="photo-caption"><span>A walk among the trees</span><span>01 / 04</span></span>
+            </button>
+            <button class="photo-card photo-card-sunset" type="button" aria-label="View photo: An evening to remember">
+              <span class="placeholder-scene" aria-hidden="true"><span class="scene-sun"></span><span class="scene-horizon"></span></span>
+              <span class="photo-caption"><span>An evening to remember</span><span>02 / 04</span></span>
+            </button>
+            <button class="photo-card photo-card-bloom" type="button" aria-label="View photo: Finding the small details">
+              <span class="placeholder-scene" aria-hidden="true"><span class="scene-bloom"></span><span class="scene-leaf"></span></span>
+              <span class="photo-caption"><span>Finding the small details</span><span>03 / 04</span></span>
+            </button>
+            <button class="photo-card photo-card-coast" type="button" aria-label="View photo: Room to breathe">
+              <span class="placeholder-scene" aria-hidden="true"><span class="scene-moon"></span><span class="scene-coast"></span></span>
+              <span class="photo-caption"><span>Room to breathe</span><span>04 / 04</span></span>
+            </button>
+          </div>
+          <div class="gallery-controls" aria-label="Photo gallery controls">
+            <button class="gallery-arrow gallery-previous" type="button" aria-label="Previous photo"><span aria-hidden="true">←</span></button>
+            <p>Click a photo to continue</p>
+            <button class="gallery-arrow gallery-next" type="button" aria-label="Next photo"><span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="container">
+        <div class="work-heading reveal">
+          <div class="section-heading">
+            <p class="eyebrow">04 / A FEW THINGS IN PROGRESS</p>
+            <h2>Selected <span class="highlight">work.</span></h2>
+          </div>
+          <p class="work-intro">A collection of projects, practice, and personal milestones. Replace each placeholder with your own details.</p>
+        </div>
+
+        <div class="project-group reveal">
+          <div class="group-heading"><h3>IT Projects</h3><span>01 — 03</span></div>
+          <div class="project-grid">
+            <article class="project-card project-lime">
+              <div class="card-top"><span>IT / PROJECT 01</span><span class="card-mark">↗</span></div>
+              <div class="project-art"><img src="images/coding.jpg" alt="Colorful source code displayed on a computer screen"></div>
+              <div class="card-bottom"><div><h4>Python Project</h4><p>A project to verify students using regular expressions</p></div></div>
+              <a class="project-link" href="https://drive.google.com/drive/folders/1zQin1XE3CwPsb56MIKS06KklAeuE2FXF?usp=sharing" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project-card project-cream">
+              <div class="card-top"><span>IT / PROJECT 02</span><span class="card-mark">↗</span></div>
+              <div class="project-art"><img src="images/coding2.jpg" alt="Close-up of colorful JavaScript code on a monitor"></div>
+              <div class="card-bottom"><div><h4>JavaScript App</h4><p>App with interactive features</p></div></div>
+              <a class="project-link" href="https://github.com/emil170309hsi-art/Projek_IT.git" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project-card project-lavender">
+              <div class="card-top"><span>IT / PROJECT 03</span><span class="card-mark">↗</span></div>
+              <div class="project-art"><img src="images/coding3.jpg" alt="Programming code in a code editor"></div>
+              <div class="card-bottom"><div><h4>Python Logic</h4><p>Learning Python logic and problem-solving techniques</p></div></div>
+              <a class="project-link" href="https://github.com/emil170309hsi-art/Projek_IT.git" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-group reveal">
+          <div class="group-heading"><h3>English Language</h3><span>04 — 06</span></div>
+          <div class="project-grid">
+            <article class="project-card project-blue">
+              <div class="card-top"><span>ENGLISH / PRACTICE 01</span><span class="card-mark">↗</span></div>
+              <div class="project-art art-letters"><span>Ab</span><i>?</i><b>!</b></div>
+              <div class="card-bottom"><div><h4>Practice Speaking</h4><p>A short video about my study in my life</p></div></div>
+              <a class="project-link" href="https://drive.google.com/drive/folders/17HI82WZ_JjCdcc5ZZ8LcgT8B9wsfZl4p" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project-card project-pink">
+              <div class="card-top"><span>ENGLISH / PRACTICE 02</span><span class="card-mark">↗</span></div>
+              <div class="project-art art-notes"><span class="note note-one">hello!</span><span class="note note-two">new words</span><span class="note note-three">✳</span></div>
+              <div class="card-bottom"><div><h4>TOEFL Exercise</h4><p>Answering TOEFL questions correctly</p></div></div>
+              <a class="project-link" href="https://drive.google.com/drive/folders/17HI82WZ_JjCdcc5ZZ8LcgT8B9wsfZl4p" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+            <article class="project-card project-yellow">
+              <div class="card-top"><span>ENGLISH / PRACTICE 03</span><span class="card-mark">↗</span></div>
+              <div class="project-art art-book"><div class="book-shape"><span></span><b>READ<br>MORE</b><i></i></div></div>
+              <div class="card-bottom"><div><h4>Grammar</h4><p>Learning about the rules of the English language</p></div></div>
+              <a class="project-link" href="https://drive.google.com/drive/folders/17HI82WZ_JjCdcc5ZZ8LcgT8B9wsfZl4p" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+
+        <div class="project-group reveal">
+          <div class="group-heading"><h3>Tahfidz Al-Qur’an</h3><span>07</span></div>
+          <div class="project-grid project-grid-single">
+            <article class="project-card project-sage">
+              <div class="card-top"><span>TAHFIDZ / JOURNEY 01</span><span class="card-mark">↗</span></div>
+              <div class="project-art"><img src="images/alquran.jpg" alt="Open Al-Qur’an with Arabic text on its pages"></div>
+              <div class="card-bottom"><div><h4>Memorizing Al-Quran</h4><p>Reciting memorized portions of Juz 25 to the teacher</p></div></div>
+              <a class="project-link" href="https://drive.google.com/file/d/1kdSvIbb8IDyVIOmyc0RJzIyd-pQgHKzG/view" target="_blank" rel="noopener noreferrer">View Project <span class="card-arrow" aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-panel reveal">
+        <div>
+          <p class="eyebrow">05 / YOUR TURN</p>
+          <h2>Have a good<br><span class="highlight">conversation</span> in mind?</h2>
+          <p class="contact-copy">I’d love to hear from you. Replace the email below with your own and let’s connect.</p>
+        </div>
+        <a class="contact-link" href="mailto:your.email@example.com">emil170309@gmail.com<span>↗</span></a>
+        <div class="contact-decoration" aria-hidden="true">✳</div>
+      </div>
+    </section>
+  </main>
+
+  <section class="tool-marquee" aria-labelledby="tool-marquee-title">
+    <div class="tool-marquee-container">
+      <header class="tool-marquee-heading">
+        <h2 id="tool-marquee-title">Tech Stack</h2>
+        <p>Tools and technologies I used to build this website.</p>
+      </header>
+      <div class="tool-marquee-viewport" role="group" aria-label="Scrolling tool logos" tabindex="0">
+        <div class="tool-marquee-track">
+          <ul class="tool-marquee-group">
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/vscode.jpg" width="56" height="56" alt="Visual Studio Code logo"></div>
+              <span>VS Code</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/html.jpg" width="56" height="56" alt="HTML5 logo"></div>
+              <span>HTML</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/css.jpg" width="56" height="56" alt="CSS3 logo"></div>
+              <span>CSS</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/github.jpg" width="56" height="56" alt="GitHub logo"></div>
+              <span>GitHub</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/js.jpg" width="56" height="56" alt="JavaScript logo"></div>
+              <span>JS</span>
+            </li>
+          </ul>
+          <ul class="tool-marquee-group" aria-hidden="true">
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/vscode.jpg" width="56" height="56" alt="Visual Studio Code logo"></div>
+              <span>VS Code</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/html.jpg" width="56" height="56" alt="HTML5 logo"></div>
+              <span>HTML</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/css.jpg" width="56" height="56" alt="CSS3 logo"></div>
+              <span>CSS</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/github.jpg" width="56" height="56" alt="GitHub logo"></div>
+              <span>GitHub</span>
+            </li>
+            <li class="tool-marquee-item">
+              <div class="tool-logo-card"><img src="images/js.jpg" width="56" height="56" alt="JavaScript logo"></div>
+              <span>JS</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top">EF<span>.</span></a>
+      <p>Made with curiosity <span aria-hidden="true">✳</span> <span id="current-year"></span></p>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
